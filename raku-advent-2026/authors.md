@@ -17,11 +17,11 @@ reminders.
 1. antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) (scheduled)
 2. finanalyst: Web page greetings
 3. lizmat: 6.e so near, and then what?
-4.
+4. antononcube: Raku AI-agent skills
 5.
 6. ash: Raku beyond Roast: is it enough?
 7. nige: HAL NO! Reining in Santa's new Reindeer  
-8. antononcube: Coloring complexity
+8. antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Notebooks/Jupyter/2027-is-prime-year.ipynb), (the notebook shows that the post is 90% ready.)
 9.
 10.
 11. ash: Raku++ 101: What, Why and How
@@ -33,7 +33,7 @@ reminders.
 17. ash: The Raku Carol
 18.
 19.
-20. antononcube: 2027 is prime year!
+20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
 22. ash: Gifts Raku Gave Away
 23. patrickb: A Rakudo TUI debugger
