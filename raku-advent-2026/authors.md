@@ -18,7 +18,7 @@ reminders.
 2. finanalyst: Web page greetings (scheduled)
 3. lizmat: 6.e so near, and then what?
 4. antononcube: Raku AI-agent skills
-5.
+5. tbrowder: Santa's Checkwriter
 6. ash: Raku beyond Roast: is it enough?
 7. nige: HAL NO! Reining in Santa's new Reindeer  
 8. antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Notebooks/Jupyter/2027-is-prime-year.ipynb), (the notebook shows that the post is 90% ready.)
