@@ -22,7 +22,7 @@ reminders.
 6. ash: Raku beyond Roast: is it enough?
 7. nige: HAL NO! Reining in Santa's new Reindeer  
 8. antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Notebooks/Jupyter/2027-is-prime-year.ipynb), (the notebook shows that the post is 90% ready.)
-9.
+9. util: Joyful Lamb(da)s
 10.
 11. ash: Raku++ 101: What, Why and How
 12.
