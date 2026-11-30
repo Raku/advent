@@ -19,12 +19,12 @@ reminders.
 3. lizmat: 6.e so near, and then what?
 4. antononcube: Raku AI-agent skills
 5. tbrowder: Santa's Checkwriter
-6. ash: Raku beyond Roast: is it enough?
+6. ash: Raku beyond Roast: what it enough? (scheduled)
 7. nige: HAL NO! Reining in Santa's new Reindeer  
 8. antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Notebooks/Jupyter/2027-is-prime-year.ipynb), (the notebook shows that the post is 90% ready.)
 9. util: Joyful Lamb(da)s
 10.
-11. ash: Raku++ 101: What, Why and How
+11. ash: Raku++ 101: What, Why and How (scheduled)
 12.
 13.
 14. ash: Raku for the web
@@ -35,7 +35,7 @@ reminders.
 19.
 20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
-22. ash: Gifts Raku Gave Away
+22. ash: Gifts Raku Gave Away, Extracts from the Case-Book (scheduled)
 23. patrickb: A Rakudo TUI debugger
 24.
 25. lizmat: Raku 2026 Review
