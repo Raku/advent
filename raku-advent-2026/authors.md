@@ -15,7 +15,7 @@ Please also send an easy and fast way to contact you to will at coleda.com. It w
 reminders.
 
 1. antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) (scheduled)
-2. finanalyst: Web page greetings
+2. finanalyst: Web page greetings (scheduled)
 3. lizmat: 6.e so near, and then what?
 4. antononcube: Raku AI-agent skills
 5.
