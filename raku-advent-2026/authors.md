@@ -17,7 +17,7 @@ reminders.
 1. antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) (scheduled)
 2. finanalyst: Web page greetings (scheduled)
 3. lizmat: 6.e so near [scheduled]
-4. antononcube: Raku AI-agent skills
+4. antononcube: [Raku AI-Agent skills](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Raku-AI-Agent-Skills.md)
 5. tbrowder: Santa's Checkwriter
 6. ash: Raku beyond Roast: what is enough? (scheduled)
 7. nige: HAL NO! Reining in Santa's new Reindeer  
