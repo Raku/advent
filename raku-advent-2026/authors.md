@@ -18,7 +18,7 @@ reminders.
 2. 🕐 finanalyst: Web page greetings
 3. 🕐 lizmat: 6.e so near
 4. 🕐 antononcube: [Raku AI-Agent skills](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Raku-AI-Agent-Skills.md)
-5. tbrowder: Santa's Checkwriter
+5. tbrowder: [Santa's Checkwriter](https://github.com/tbrowder/advent/blob/main/raku-advent-2026/articles/tbrowder1.md)
 6. 🕐 ash: Raku beyond Roast: what is enough?
 7. nige: HAL NO! Reining in Santa's new Reindeer  
 8. antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Notebooks/Jupyter/2027-is-prime-year.ipynb), (the notebook shows that the post is 90% ready.)
