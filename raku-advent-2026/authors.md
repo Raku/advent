@@ -25,7 +25,7 @@ reminders.
 9. util: Joyful Lamb(da)s
 10. ⚠️
 11. 🕐 ash: Raku++ 101: What, Why and How
-12. ⚠️
+12. tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
 13. ⚠️
 14. 🕐 ash: Raku for the web
 15. ⚠️
