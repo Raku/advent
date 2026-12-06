@@ -26,7 +26,7 @@ reminders.
 10. tbrowder: Santa's Checkwriter II
 11. 🕐 ash: Raku++ 101: What, Why and How
 12. tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
-13. ⚠️
+13. lizmat: 6.e, so now what?
 14. 🕐 ash: Raku for the web
 15. ⚠️
 16. ⚠️
