@@ -32,7 +32,7 @@ reminders.
 16. ⚠️
 17. ash: The Raku Carol
 18. ⚠️
-19. tbrowder: Santa Meets Ebeneezer
+19. tbrowder: Santa Meets Ebenezer
 20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
 22. 🕐 ash: Gifts Raku Gave Away, Extracts from the Case-Book
