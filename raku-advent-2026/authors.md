@@ -21,7 +21,7 @@ reminders.
 5. 🕐 tbrowder: [Santa's Checkwriter](https://github.com/tbrowder/advent/blob/main/raku-advent-2026/articles/tbrowder1.md)
 6. 🕐 ash: Raku beyond Roast: what is enough?
 7. 🕐 nige: HAL NO! Reining in Santa's new Reindeer  
-8. antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Notebooks/Jupyter/2027-is-prime-year.ipynb), (the notebook shows that the post is 90% ready.)
+8. 🕐 antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/2027-is-prime-year.md)
 9. util: Joyful Lamb(da)s
 10. tbrowder: Santa's Checkwriter - Part 2
 11. 🕐 ash: Raku++ 101: What, Why and How
