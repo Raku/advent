@@ -30,7 +30,7 @@ reminders.
 14. 🕐 ash: Raku for the web
 15. ⚠️
 16. ⚠️
-17. ash: The Raku Carol
+17. 🕐 ash: A Raku Carol
 18. ⚠️
 19. tbrowder: Santa Meets Ebenezer
 20. antononcube: Coloring the Complex Plane
