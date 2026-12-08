@@ -22,9 +22,9 @@ reminders.
 6. 🕐 ash: Raku beyond Roast: what is enough?
 7. 🕐 nige: HAL NO! Reining in Santa's new Reindeer  
 8. 🕐 antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/2027-is-prime-year.md)
-9. util: Joyful Lamb(da)s
-10. tbrowder: Santa's Checkwriter - Part 2
-11. 🕐 ash: Raku++ 101: What, Why and How
+9. 🕐 ash: Raku++ 101: What, Why and How
+10. util: Joyful Lamb(da)s
+11. tbrowder: Santa's Checkwriter - Part 2
 12. tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
 13. lizmat: 6.e, so now what?
 14. 🕐 ash: Raku for the web
