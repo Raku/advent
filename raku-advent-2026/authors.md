@@ -25,7 +25,7 @@ reminders.
 9. 🕐 ash: Raku++ 101: What, Why and How
 10. 🕐 util: Joyful Lamb(da)s
 11. tbrowder: Santa's Checkwriter - Part 2
-12. tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
+12. 🕐 tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
 13. lizmat: 6.e, so now what?
 14. 🕐 ash: Raku for the web
 15. ⚠️
