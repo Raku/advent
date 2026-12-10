@@ -37,5 +37,5 @@ reminders.
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
 22. 🕐 ash: Gifts Raku Gave Away, Extracts from the Case-Book
 23. patrickb: A Rakudo TUI debugger
-24. ⚠️
+24. [FEEL FREE TO CLAIM THIS DAY!] ash: A Product Tree for Christmas: Fast Factorials in Raku++, Rakudo and mutsu
 25. lizmat: Raku 2026 Review
