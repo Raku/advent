@@ -14,17 +14,17 @@ editors.
 Please also send an easy and fast way to contact you to will at coleda.com. It will be used mainly for
 reminders.
 
-1. 🕐 antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) 
-2. 🕐 finanalyst: Web page greetings
-3. 🕐 lizmat: 6.e so near
-4. 🕐 antononcube: [Raku AI-Agent skills](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Raku-AI-Agent-Skills.md)
-5. 🕐 tbrowder: [Santa's Checkwriter](https://github.com/tbrowder/advent/blob/main/raku-advent-2026/articles/tbrowder1.md)
-6. 🕐 ash: Raku beyond Roast: what is enough?
-7. 🕐 nige: HAL NO! Reining in Santa's new Reindeer  
-8. 🕐 antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/2027-is-prime-year.md)
-9. 🕐 ash: Raku++ 101: What, Why and How
+01. 🕐 antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) 
+02. 🕐 finanalyst: Web page greetings
+03. 🕐 lizmat: 6.e so near
+04. 🕐 antononcube: [Raku AI-Agent skills](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Raku-AI-Agent-Skills.md)
+05. 🕐 tbrowder: [Santa's Checkwriter](https://github.com/tbrowder/advent/blob/main/raku-advent-2026/articles/tbrowder1.md)
+06. 🕐 ash: Raku beyond Roast: what is enough?
+07. 🕐 nige: HAL NO! Reining in Santa's new Reindeer  
+08. 🕐 antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/2027-is-prime-year.md)
+09. 🕐 ash: Raku++ 101: What, Why and How
 10. 🕐 util: Joyful Lamb(da)s
-11. tbrowder: Santa's Checkwriter - Part 2
+11. 🕐 tbrowder: Santa's Checkwriter - Part 2
 12. 🕐 tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
 13. lizmat: 6.e, so now what?
 14. 🕐 ash: Raku for the web
