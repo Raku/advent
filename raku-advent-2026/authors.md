@@ -26,12 +26,12 @@ reminders.
 10. 🕐 util: Joyful Lamb(da)s
 11. 🕐 tbrowder: Santa's Checkwriter - Part 2
 12. 🕐 tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
-13. lizmat: 6.e, so now what?
+13. lizmat: 6.e, nearer still!
 14. 🕐 ash: Raku for the web
 15. ⚠️
 16. ⚠️
 17. 🕐 ash: A Raku Carol
-18. ⚠️
+18. lizmat: 6.e, so now what?
 19. tbrowder: Santa Meets Ebenezer
 20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
