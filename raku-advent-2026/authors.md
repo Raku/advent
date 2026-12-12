@@ -26,7 +26,7 @@ reminders.
 10. 🕐 util: Joyful Lamb(da)s
 11. 🕐 tbrowder: Santa's Checkwriter - Part 2
 12. 🕐 tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
-13. lizmat: 6.e, nearer still!
+13. 🕐 lizmat: 6.e, nearer still!
 14. 🕐 ash: Raku for the web
 15. guifa: Timish, Datish, Alabamish
 16. antononcube: [Rakudo vs Rakupp vs Mutsu](https://github.com/antononcube/Raku-Application-Benchmarks) 90% written
