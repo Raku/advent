@@ -32,7 +32,7 @@ reminders.
 16. antononcube: [Rakudo vs Rakupp vs Mutsu](https://github.com/antononcube/Raku-Application-Benchmarks) 90% written
 17. 🕐 ash: A Raku Carol
 18. lizmat: 6.e, so now what?
-19. tbrowder: Santa Meets Ebenezer
+19. tbrowder: Santa Meets Ebenezer Scrooge
 20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
 22. 🕐 ash: Gifts Raku Gave Away, Extracts from the Case-Book
