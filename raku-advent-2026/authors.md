@@ -28,14 +28,14 @@ reminders.
 12. 🕐 tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
 13. 🕐 lizmat: 6.e, nearer still!
 14. 🕐 ash: Raku for the web
-15. 🕐 ash: A Raku Carol
+15. 🕐 ash: Gifts Raku Gave Away, Extracts from the Case-Book
 16. antononcube: [Rakudo vs Rakupp vs Mutsu](https://github.com/antononcube/Raku-Application-Benchmarks) 90% written
 17. guifa: Timish, Datish, Alabamish
 18. lizmat: 6.e, so now what?
 19. tbrowder: Santa Meets Ebenezer Scrooge
 20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
-22. 🕐 ash: Gifts Raku Gave Away, Extracts from the Case-Book
+22. ash: A Product Tree for Christmas: Fast Factorials in Raku++, Rakudo and mutsu
 23. patrickb: A Rakudo TUI debugger
-24. [FEEL FREE TO CLAIM THIS DAY!] ash: A Product Tree for Christmas: Fast Factorials in Raku++, Rakudo and mutsu
+24. 🕐 ash: A Raku Carol
 25. lizmat: Raku 2026 Review
