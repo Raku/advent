@@ -28,9 +28,9 @@ reminders.
 12. 🕐 tokuhirom: mutsu — a Rust implementation of Raku, 1.0 and beyond
 13. 🕐 lizmat: 6.e, nearer still!
 14. 🕐 ash: Raku for the web
-15. guifa: Timish, Datish, Alabamish
+15. 🕐 ash: A Raku Carol
 16. antononcube: [Rakudo vs Rakupp vs Mutsu](https://github.com/antononcube/Raku-Application-Benchmarks) 90% written
-17. 🕐 ash: A Raku Carol
+17. guifa: Timish, Datish, Alabamish
 18. lizmat: 6.e, so now what?
 19. tbrowder: Santa Meets Ebenezer Scrooge
 20. antononcube: Coloring the Complex Plane
