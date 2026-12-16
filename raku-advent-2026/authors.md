@@ -34,7 +34,7 @@ reminders.
 18. lizmat: 6.e, so now what?
 19. tbrowder: Santa Meets Ebenezer Scrooge
 20. antononcube: Coloring the Complex Plane
-21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
+21. nige: What the HAL is a Meta-Harness?
 22. ash: A Product Tree for Christmas: Fast Factorials in Raku++, Rakudo and mutsu
 23. patrickb: A Rakudo TUI debugger
 24. 🕐 ash: A Raku Carol
