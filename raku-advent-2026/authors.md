@@ -31,7 +31,7 @@ reminders.
 15. 🕐 ash: Gifts Raku Gave Away, Extracts from the Case-Book
 16. 🕐 antononcube: [Rakudo vs Rakupp vs Mutsu](https://github.com/antononcube/Raku-Application-Benchmarks)
 17. 🕐 guifa: [Santa around the World](https://gist.github.com/alabamenhu/189f424ae6262edb037e25d5df31032a)
-18. lizmat: 6.e, so now what?
+18. 🕐 lizmat: 6.e: Then What?
 19. tbrowder: Santa Meets Ebenezer Scrooge
 20. antononcube: Coloring the Complex Plane
 21. nige: What the HAL is a Meta-Harness?
