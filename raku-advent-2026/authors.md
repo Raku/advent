@@ -33,7 +33,7 @@ reminders.
 17. 🕐 guifa: [Santa around the World](https://gist.github.com/alabamenhu/189f424ae6262edb037e25d5df31032a)
 18. 🕐 lizmat: 6.e: Then What?
 19. 🕐 tbrowder: Santa Meets Ebenezer Scrooge
-20. antononcube: Coloring the Complex Plane
+20. 🕐 antononcube: [The Venus Pentagram Patterns](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/The-Venus-Pentagram-Pattern.md)
 21. 🕐 nige: What the HAL is a Meta-Harness?
 22. 🕐 ash: A Product Tree for Christmas: Fast Factorials in Raku++, Rakudo and mutsu
 23. patrickb: A Rakudo TUI debugger
