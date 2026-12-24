@@ -36,6 +36,6 @@ reminders.
 20. 🕐 antononcube: [The Venus Pentagram Patterns](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/The-Venus-Pentagram-Pattern.md)
 21. 🕐 nige: What the HAL is a Meta-Harness?
 22. 🕐 ash: A Product Tree for Christmas: Fast Factorials in Raku++, Rakudo and mutsu
-23. patrickb: A Rakudo TUI debugger
+23. 🕐 patrickb: A Rakudo TUI debugger
 24. 🕐 ash: A Raku Carol
-25. lizmat: Raku 2026 Review
+25. 🕐 lizmat: Raku 2026 Review
